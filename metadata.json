@@ -1,0 +1,6 @@
+{
+  "name": "Agent A1 — Analyste ISTQB",
+  "description": "Analyse d'exigences logicielles validées (IREB) et déduction structurée des conditions de test selon les bonnes pratiques ISTQB avec Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
